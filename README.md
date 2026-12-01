@@ -220,24 +220,6 @@ dimensions does not match the required dimensions for this publication.
 Required dimensions: GEO,AAR,KJONN,ALDER,LANDBAK']}
 ```
 
----
-
-## Examples
-
-Run them in order. Each one builds on the previous one.
-
-| File | What it shows |
-|---|---|
-| [`example_1_sources.py`](example_1_sources.py) | list all databases |
-| [`example_2_tables.py`](example_2_tables.py) | list tables, filter by date |
-| [`example_3_dimensions.py`](example_3_dimensions.py) | dimensions, nested categories, flags |
-| [`example_4_data.py`](example_4_data.py) | your first real data request |
-| [`example_5_filters_and_formats.py`](example_5_filters_and_formats.py) | all filter types, formats, errors |
-
-```powershell
-python example_1_sources.py
-```
-
 If Norwegian letters (æ, ø, å) look wrong in a Windows terminal, run `$env:PYTHONIOENCODING="utf-8"` first.
 
 ---
