@@ -1,4 +1,4 @@
-# fhiwrapper
+# fhi-wrapper
 
 A small Python wrapper for the **FHI open statistics API** (Folkehelseinstituttet / Norwegian Institute of Public Health).
 
@@ -19,7 +19,7 @@ The only dependency is [`requests`](https://requests.readthedocs.io/). The whole
 
 ---
 
-## The big picture (read this first)
+## The big picture
 
 The API is organised in three levels:
 
@@ -92,8 +92,6 @@ fhi.table("nokkel", 175)                           # info about one table
 ---
 
 ## Step 3 – Dimensions (what can I filter on?)
-
-Think of a table as a cube of numbers. Each **dimension** is one side of the cube:
 
 | Code | Meaning | Example categories |
 |---|---|---|
@@ -221,20 +219,5 @@ Required dimensions: GEO,AAR,KJONN,ALDER,LANDBAK']}
 ```
 
 If Norwegian letters (æ, ø, å) look wrong in a Windows terminal, run `$env:PYTHONIOENCODING="utf-8"` first.
-
----
-
-## Method reference
-
-| Method | HTTP call |
-|---|---|
-| `sources()` | `GET /Common/source` |
-| `tables(source, modified_after=None)` | `GET /{source}/table` |
-| `table(source, table_id)` | `GET /{source}/table/{id}` |
-| `dimensions(source, table_id)` | `GET /{source}/table/{id}/dimension` |
-| `metadata(source, table_id)` | `GET /{source}/table/{id}/metadata` |
-| `flags(source, table_id)` | `GET /{source}/table/{id}/flag` |
-| `query(source, table_id)` | `GET /{source}/table/{id}/query` |
-| `data(source, table_id, filters, format="csv2", max_rows=None)` | `POST /{source}/table/{id}/data` |
 
 Base URL: `https://statistikk-data.fhi.no/api/open/v1`
